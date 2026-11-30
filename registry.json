@@ -49,6 +49,13 @@
       "description": "OpenTelemetry instrumentation — traces, metrics, and automatic Fiber HTTP spans via OTLP",
       "source": "slice-soft",
       "tags": ["observability", "opentelemetry", "otel", "tracing", "metrics", "otlp", "grafana", "jaeger", "datadog"]
+    },
+    {
+      "alias": "cron",
+      "repo": "github.com/slice-soft/ss-keel-cron",
+      "description": "Scheduled jobs with cron expressions — implements contracts.Scheduler",
+      "source": "slice-soft",
+      "tags": ["scheduler", "cron", "jobs", "background", "tasks"]
     }
   ]
 }
