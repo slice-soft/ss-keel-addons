@@ -56,6 +56,13 @@
       "description": "Scheduled jobs with cron expressions — implements contracts.Scheduler",
       "source": "slice-soft",
       "tags": ["scheduler", "cron", "jobs", "background", "tasks"]
+    },
+    {
+      "alias": "mail",
+      "repo": "github.com/slice-soft/ss-keel-mail",
+      "description": "Email sending via SendGrid or SMTP — implements contracts.Mailer",
+      "source": "slice-soft",
+      "tags": ["mail", "email", "sendgrid", "smtp"]
     }
   ]
 }
